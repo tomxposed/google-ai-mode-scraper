@@ -1,6 +1,6 @@
 # google-ai-mode
 
-A clean, minimal, and production-ready npm library to scrape and extract text from Google AI Mode (udm=50), powered by [Patchright](https://github.com/kaliiiiiiiiii/patchright).
+A clean, minimal, and production-ready npm library to scrape and extract text from Google AI Mode, powered by [Patchright](https://github.com/Kaliiiiiiiiii-Vinyzu/patchright-nodejs).
 
 ## Features
 
